@@ -1,16 +1,7 @@
 # miniprojek
 
-A new Flutter project.
+<img width="1919" height="889" alt="Cuplikan layar 2025-10-27 093659" src="https://github.com/user-attachments/assets/8297641e-00ae-4f88-a132-0d92e7546438" />
+<img width="1918" height="894" alt="Cuplikan layar 2025-10-27 093720" src="https://github.com/user-attachments/assets/668925b2-fea1-4f94-9dde-c96a4755ef86" />
+<img width="1919" height="891" alt="Cuplikan layar 2025-10-27 093710" src="https://github.com/user-attachments/assets/f2857dc9-d022-41da-b3d3-34cc2507395e" />
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
